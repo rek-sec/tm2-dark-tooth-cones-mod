@@ -77,7 +77,7 @@ El BIN y el CUE de R6 se generan en `output/Singletrac V3.6 Mod by Rek R6 - Tema
 ## Contacto y Comunidad
 
 - **Email:** reksecsys@gmail.com
-- **WhatsApp:** [@reksec]()
+- **WhatsApp:** @reksec
 - [Canal Youtube](https://www.youtube.com/@rek-sec)
 
 ## Donaciones y suscripción
